@@ -59,12 +59,7 @@
         {
           "id": "71b6d38c-c4e2-4530-b799-c59f0d42f731",
           "text": "मण्डूकरूपिणा वरुणेन चतूरूपो नारायणः स्तूयते।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -162,13 +157,8 @@
         },
         {
           "id": "8b997f5b-c482-440d-88e1-cfb690306bf5",
-          "text": "इति बृहत्संहितायाम्॥*॥"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+          "text": "इति बृहत्संहितायाम्॥"
+        },
         {
           "pramana": true,
           "children": [
@@ -221,12 +211,7 @@
         {
           "id": "9223a30d-4d40-42e4-b81d-6899350d00ad",
           "text": "इति विशेषणम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -274,12 +259,7 @@
           "id": "ea20d00c-3776-473c-aa4c-ca3ecd3733f7",
           "text": "सर्वं ह्येतद् ब्रह्मेति॥",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "658d088e-6620-4170-a104-37879bee5916",
           "text": "श्रीब्रह्मादिसकलदेहेषु स्थित्वाऽऽदानादिकर्ता योऽयं कश्चित् प्रतीयते, जीवानामस्वातन्त्र्यदर्शनात्, सोऽपि स एवेति दर्शयति-"
@@ -588,12 +568,7 @@
         {
           "id": "5dc69040-e640-4bd6-b85c-b049e9a2b771",
           "text": "इति वक्ष्यमाणत्वात्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "87d0c1c9-e879-488e-a919-3e3fb3cc1357",
           "text": "विषयभोगं विनाऽऽनन्दमात्रभुक्त्वात्"
@@ -647,12 +622,7 @@
         {
           "id": "fb19352e-d7f9-40c3-bd50-f2c26347b103",
           "text": "एष चतूरूप आत्मा सर्वज्ञत्वसर्वेश्वरत्वादिलक्षणः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -694,12 +664,7 @@
         {
           "id": "5a1d6a0a-bda9-4ce6-9fc0-66a09240b6da",
           "text": "इति मार्कण्डेये।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -918,12 +883,7 @@
         {
           "id": "229a8aaa-0bb2-4b96-987c-10b6d6179453",
           "text": "इति गारुडे।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "acda178e-0652-47a2-8a29-4789c3712685",
           "text": "खण्डचतुष्टयेऽपि पृथक्पृथक्।",
@@ -1275,71 +1235,32 @@
       "content_type": "Sarvamula",
       "children": [
         {
-          "pramana": true,
-          "children": [
-            {
-              "id": "3b79b81c-e619-4f16-8a73-58a78966d90f",
-              "text": "“स आत्मा स विज्ञेयः”",
-              "kutra": "माण्डूकोपनिषत् २/१",
-              "reference": "a098c8cc-fd2d-490c-89b1-241f940f4f11"
-            }
-          ],
-          "kutra": "माण्डूकोपनिषत् २/१",
-          "link": "a098c8cc-fd2d-490c-89b1-241f940f4f11"
+          "id": "3b79b81c-e619-4f16-8a73-58a78966d90f",
+          "text": "“स आत्मा स विज्ञेयः”",
+          "kutra": "माण्डूकोपनिषत् २/१"
         },
         {
           "id": "9ff8169e-8f14-4264-8d30-f1edd635adea",
           "text": "इति"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
-          "pramana": true,
-          "children": [
-            {
-              "id": "cb921220-09e4-4204-8ff7-1bac29b11cf3",
-              "text": "“सोऽयमात्मा चतुष्पात्”",
-              "kutra": "माण्डूकोपनिषत् १/३",
-              "reference": "b59f1d22-180b-4d4a-8a7a-d40fb1ae8962"
-            }
-          ],
-          "kutra": "माण्डूकोपनिषत् १/३",
-          "link": "b59f1d22-180b-4d4a-8a7a-d40fb1ae8962"
+          "id": "cb921220-09e4-4204-8ff7-1bac29b11cf3",
+          "text": "“सोऽयमात्मा चतुष्पात्”",
+          "kutra": "माण्डूकोपनिषत् १/३"
         },
         {
           "id": "926fd65f-edf8-4140-9a71-091c18cdffca",
           "text": "इति चतुर्धा विभक्त उच्यत उपसंहारार्थम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
-          "pramana": true,
-          "children": [
-            {
-              "id": "7cbbad13-155e-431d-ab29-532fc8d8e92f",
-              "text": "“सोयमात्माऽध्यक्षरम्”",
-              "kutra": "माण्डूकोपनिषत् ३/१",
-              "reference": "55fb9875-6151-4b87-9746-9b1aaff43711"
-            }
-          ],
-          "kutra": "माण्डूकोपनिषत् ३/१",
-          "link": "55fb9875-6151-4b87-9746-9b1aaff43711"
+          "id": "7cbbad13-155e-431d-ab29-532fc8d8e92f",
+          "text": "“सोयमात्माऽध्यक्षरम्”",
+          "kutra": "माण्डूकोपनिषत् ३/१"
         },
         {
           "id": "d30d4b04-277a-49bd-8ff5-67c9c1d26ed3",
           "text": "इति पृथगारम्भात्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1481,12 +1402,7 @@
         {
           "id": "0dc7b8b1-1563-49dc-a176-fd4ff3bb0a01",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1514,12 +1430,7 @@
           "text": "इति कौषारवश्रुतिः।",
           "bg_patha": "इति कौषरवश्रुतिः।",
           "trk_patha": "इति कौषारवश्रुतिः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1624,12 +1535,7 @@
         {
           "id": "1d3823b2-4d83-461a-bd5d-ecd2a7b7e331",
           "text": "इति प्रत्यये।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1714,12 +1620,7 @@
         {
           "id": "c1365133-108b-41dc-9fb5-df146abbe6e9",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1750,12 +1651,7 @@
         {
           "id": "ae778740-2dd3-4b31-8f36-6e0f2ecd48f7",
           "text": "न संवेदयतीत्यस्वीकारे"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "46c4d314-31b5-4832-b91b-44df8f4da664",
           "text": "“तुर्यं तत् सर्वदृक् सदा”",
@@ -1771,21 +1667,11 @@
         {
           "id": "54e4b736-db7d-4c27-94ad-02d463285811",
           "text": "इति च विरुद्धम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "4caa20ef-966e-44c4-a780-e9d6e959559a",
           "text": "द्वैतग्रहणाकारणत्वं तुल्यमित्यर्थः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2177,12 +2063,7 @@
         {
           "id": "4b09dbcf-df26-47c5-ba1f-35577f162839",
           "text": "इति।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2350,12 +2231,7 @@
           "id": "347bf63c-0656-4aae-808a-e4510290a98e",
           "text": "अकारः।",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "2d6de90e-3841-42c0-8535-33ac6d12d968",
           "text": "तत्र पूर्वोक्तो"
@@ -2374,12 +2250,7 @@
         {
           "id": "23625c83-50e3-473b-bcef-ac97638a0aae",
           "text": "इत्याद्यनुवादः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "9844c852-ed7d-4878-b473-7cb2524cc9c6",
           "text": "“अकारः”",
@@ -2388,12 +2259,7 @@
         {
           "id": "64d36f13-d752-4882-8080-fd74986951bd",
           "text": "इत्यादिकं विधेयम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "dcbc87bb-0eaf-4537-b3a7-99ede4381735",
           "text": "प्राज्ञस्तैजसश्चादिरस्येत्यादिमान्।"
@@ -2446,12 +2312,7 @@
           "id": "e73a3ca5-2077-48b5-b2b8-f723dec8bdbb",
           "text": "भवति॥ *॥",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "52dd8c42-10d9-4cd9-a75f-a7cd7b7dd477",
           "text": "मितेः",
@@ -2783,22 +2644,11 @@
           "id": "979e508f-a303-4359-bcd2-9be32bec2a63",
           "text": "अगतिर्न विद्यत इति॥",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
-          "pramana": true,
-          "children": [
-            {
-              "id": "2c1d65c1-4900-410c-bd42-500c7eb7c197",
-              "text": "“आत्मानं संविशति”",
-              "pratika_type": "Mula",
-              "kutra": "माण्डूकोपनिषत् ४/१"
-            }
-          ],
+          "id": "2c1d65c1-4900-410c-bd42-500c7eb7c197",
+          "text": "“आत्मानं संविशति”",
+          "pratika_type": "Mula",
           "kutra": "माण्डूकोपनिषत् ४/१"
         },
         {
@@ -2843,12 +2693,7 @@
         {
           "id": "2711e17e-7f34-4c14-9ea7-9ad31f2d0de8",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3154,21 +2999,11 @@
         {
           "id": "11ed5be8-b661-4dba-b9cc-77d7d2827bfe",
           "text": "इति ब्रह्मतर्के।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "e84b2f1c-2080-41a9-98cc-31c7d4df135d",
           "text": "पूर्वावतारे पश्चिमावतारेऽपि पूर्ण एवेति"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "baba6d8b-56a1-475c-9401-66cb64532c6d",
           "text": "“प्रणवो ह्यपरं ब्रह्म”",
@@ -3480,7 +3315,7 @@
       }
     },
     "8b997f5b-c482-440d-88e1-cfb690306bf5": {
-      "text": "इति बृहत्संहितायाम्॥*॥",
+      "text": "इति बृहत्संहितायाम्॥",
       "kutra": "",
       "pratika_type": "",
       "pathanatara": {
@@ -5061,8 +4896,7 @@
       "pathanatara": {
         "bg_patha": "",
         "trk_patha": ""
-      },
-      "reference": "a098c8cc-fd2d-490c-89b1-241f940f4f11"
+      }
     },
     "9ff8169e-8f14-4264-8d30-f1edd635adea": {
       "text": "इति",
@@ -5080,8 +4914,7 @@
       "pathanatara": {
         "bg_patha": "",
         "trk_patha": ""
-      },
-      "reference": "b59f1d22-180b-4d4a-8a7a-d40fb1ae8962"
+      }
     },
     "926fd65f-edf8-4140-9a71-091c18cdffca": {
       "text": "इति चतुर्धा विभक्त उच्यत उपसंहारार्थम्।",
@@ -5099,8 +4932,7 @@
       "pathanatara": {
         "bg_patha": "",
         "trk_patha": ""
-      },
-      "reference": "55fb9875-6151-4b87-9746-9b1aaff43711"
+      }
     },
     "d30d4b04-277a-49bd-8ff5-67c9c1d26ed3": {
       "text": "इति पृथगारम्भात्।",

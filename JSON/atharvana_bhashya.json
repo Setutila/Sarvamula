@@ -595,12 +595,7 @@
           "text": "इति भारते।",
           "bg_patha": "इति च भारते।",
           "trk_patha": "इति भारते।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -644,7 +639,7 @@
               "reference": "b9e91a16-d880-4315-af75-82d4d4f220aa"
             },
             {
-              "id": "",
+              "id": "00cf417b-5288-4222-bb8c-2b1ffcb373ca",
               "text": "मन्त्रेषु कर्माणि कवयो यान्यपश्यन्”",
               "reference": "1d6c4489-2cb3-4b9e-bced-6f1c76ca95c7"
             }
@@ -721,12 +716,7 @@
           "text": "शिरोव्रतमित्युपलक्षणत्वेन।",
           "bg_patha": "शिरोव्रतमित्युपलक्षणत्वेन",
           "trk_patha": "शिरोव्रतमित्युपलक्षणत्वेन"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -934,12 +924,7 @@
         {
           "id": "0799c7cc-b2bc-4ad4-95d5-61aaa47142fb",
           "text": "परब्रह्मलोकः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -973,12 +958,7 @@
           "text": "इति व्यासस्मृतौ।",
           "bg_patha": "इति हि व्यासस्मृतिः।",
           "trk_patha": "इति व्यासस्मृतौ।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -998,12 +978,7 @@
         {
           "id": "3947c141-5c3e-4271-800a-7179952665ea",
           "text": "इति च श्रुतिः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1076,12 +1051,7 @@
           "text": "इति च।",
           "bg_patha": "इतीति।",
           "trk_patha": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1108,12 +1078,7 @@
         {
           "id": "1ed35d16-090e-45aa-91a8-f7ff8b24f975",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1147,12 +1112,7 @@
         {
           "id": "89b0c653-cb8a-4867-a0ab-098f10069dc1",
           "text": "इत्येवोक्तत्वाच्च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1179,12 +1139,7 @@
         {
           "id": "236ddb2b-49c9-469e-aec3-2452a1c144e7",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1248,12 +1203,7 @@
         {
           "id": "500ab210-0499-4dcd-a6ab-9f4e8d0f2a9a",
           "text": "इति पाद्मे।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1503,12 +1453,7 @@
         {
           "id": "d42d431f-94ae-418a-89f9-177dcad8025c",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2011,12 +1956,7 @@
         {
           "id": "eb72fa8a-4829-4a0e-bc1e-30da17e0df51",
           "text": "भगवानेव।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2038,12 +1978,7 @@
         {
           "id": "6c97cea5-b4ff-4ba5-8d65-2c561a6382a0",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2145,10 +2080,12 @@
               "text": "“नाभिह्रदादिह सतोऽम्भसि यस्य पुंसो विज्ञानशक्तिरहमासमनन्तशक्तेः”",
               "kutra": "भागवतम् ३/१०/२४",
               "bg_patha": "इति हि भागवते।",
-              "trk_patha": "इति भागवते।"
+              "trk_patha": "इति भागवते।",
+              "reference": "7ca610e0-5731-4da9-809b-8217e0678a9d"
             }
           ],
-          "kutra": "भागवतम् ३/१०/२४"
+          "kutra": "भागवतम् ३/१०/२४",
+          "link": "7ca610e0-5731-4da9-809b-8217e0678a9d"
         },
         {
           "id": "d90ea7d1-1c32-4aa7-b762-ac74a142664f",
@@ -2628,12 +2565,7 @@
         {
           "id": "9c874e9a-173a-4f81-a66f-9b2dd8daa972",
           "text": "इत्युक्तत्वात्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2905,12 +2837,7 @@
         {
           "id": "5123e6a7-6573-42f6-ae5c-3c669edcfd00",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "7bf1db52-c118-4188-8101-ad31b36912a3",
           "text": "षोडशकलाशरीरो न भवतीति"
@@ -3055,12 +2982,7 @@
           "id": "186931b0-a9e5-4276-a69d-422f263c02c6",
           "text": "निहितम्।",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3139,12 +3061,7 @@
         {
           "id": "41807181-b9d0-4c5f-aa65-9297c10bff63",
           "text": "प्रत्यन्यदतिवर्तन्ते।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3291,12 +3208,7 @@
           "id": "aabb5baf-aeb4-4624-ade0-bcda3886bc57",
           "text": "एवापियन्ति।",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3464,12 +3376,7 @@
         {
           "id": "59dc5ab8-156f-45fa-8703-540270d8a10a",
           "text": "जीवश्च परमात्मनि प्रविशन्ति।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3507,16 +3414,11 @@
           ]
         },
         {
-          "id": "ष",
+          "id": "2ad742a9-fe83-45c3-9e34-3e1e4c2caa9a",
           "text": "इति मुक्तिविवेके।",
           "bg_patha": "इति मुक्तविवेके।",
           "trk_patha": "इति मुक्तिविवेके।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3695,12 +3597,7 @@
         {
           "id": "969bb37d-e9ff-41f4-80a6-c46d98d9b8c4",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -3827,12 +3724,7 @@
         {
           "id": "927e2327-f5fd-4fd5-b09f-2e47adbde681",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -5063,7 +4955,7 @@
       },
       "reference": "b9e91a16-d880-4315-af75-82d4d4f220aa"
     },
-    "": {
+    "00cf417b-5288-4222-bb8c-2b1ffcb373ca": {
       "text": "मन्त्रेषु कर्माणि कवयो यान्यपश्यन्”",
       "kutra": "",
       "pratika_type": "",
@@ -6744,7 +6636,8 @@
       "pathanatara": {
         "bg_patha": "इति हि भागवते।",
         "trk_patha": "इति भागवते।"
-      }
+      },
+      "reference": "7ca610e0-5731-4da9-809b-8217e0678a9d"
     },
     "d90ea7d1-1c32-4aa7-b762-ac74a142664f": {
       "text": "इति भागवते।",
@@ -8360,7 +8253,7 @@
         "trk_patha": ""
       }
     },
-    "ष": {
+    "2ad742a9-fe83-45c3-9e34-3e1e4c2caa9a": {
       "text": "इति मुक्तिविवेके।",
       "kutra": "",
       "pratika_type": "",

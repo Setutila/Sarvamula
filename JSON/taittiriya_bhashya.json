@@ -145,12 +145,7 @@
         {
           "id": "d384749a-b7a3-4951-b2c7-811beffe4f6a",
           "text": "इत्यादि यजुःसंहितायाम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -574,12 +569,7 @@
         {
           "id": "646e9fe8-992a-4d7c-84a2-4998964bd98f",
           "text": "च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -674,12 +664,7 @@
         {
           "id": "0128cf2c-e826-4ff4-99ab-ffc5c408603b",
           "text": "इति प्रकॢप्ते।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1140,23 +1125,13 @@
         {
           "id": "1e900a4e-cddd-45ee-a08c-ae3f67b2d34f",
           "text": "इत्यादिश्रुतेः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "9f9a8733-7d9f-4ef0-9673-edd31720864a",
           "text": "सर्वव्याहृतीनां प्रवेत्ता माहाचमस्यश्चतुर्थीत्वेनैतां प्रवेदयत इति विशेषः।",
           "bg_patha": "सर्वव्याहृतीनां प्रवेत्ता माहाचमस्यश्चतुर्थीत्वेनैव तां प्रवेदयत इति विशेषः।",
           "trk_patha": "सर्वव्याहृतीनां प्रवेत्ता माहाचमस्यश्चतुर्थीत्वेनैतां प्रवेदयत इति विशेषः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1572,12 +1547,7 @@
           "id": "5253cf7f-0f3a-40c3-a863-78c1991c5444",
           "text": "सत्यम्।",
           "pratika_type": "Mula"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1601,21 +1571,11 @@
         {
           "id": "dd235642-85d2-489e-818d-e1625cdb6bbb",
           "text": "इति शब्दनिर्णये।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "5fe255a4-69ec-42a5-b70d-772eb7ebf06b",
           "text": "सर्वकर्मकृतिकालेष्वपि स्वाध्यायप्रवचनयोः कर्तव्यत्वात् तयोः सर्वत्रानुषङ्गः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1639,21 +1599,11 @@
         {
           "id": "0ba44141-4820-435d-b26a-70fe25147236",
           "text": "इति कर्मतत्त्वे।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "b9a971a8-2095-4642-83e2-d578d21c49d9",
           "text": "आत्मनश्चेन्मनसैवार्थवचनम्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1675,12 +1625,7 @@
         {
           "id": "ea67904e-77a1-4533-aafe-f322f30efae3",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1702,12 +1647,7 @@
         {
           "id": "ddf18b92-1a6d-4852-849d-c83cf8fe6f68",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1731,12 +1671,7 @@
         {
           "id": "e69caeac-574c-4600-b3fb-3e1e30747868",
           "text": "इति च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -1780,12 +1715,7 @@
         {
           "id": "63b277b4-0b54-44ba-a360-3c64b485e23a",
           "text": "इति भारते।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -2199,7 +2129,7 @@
       "children": [
         {
           "id": "2026b4ef-1240-4947-9230-394560a2df37",
-          "text": "॥ इति शिक्षावल्ली॥"
+          "text": "॥ इति तैत्तिरीयोपनिषदि शिक्षावल्ली॥"
         }
       ]
     },
@@ -2328,12 +2258,7 @@
         {
           "id": "fa2efc8b-c555-4452-bd48-1fd64252e4ec",
           "text": "तदप्येष श्लोको भवति।"
-        }
-      ]
-    },
-    {
-      "content_type": "Mula",
-      "children": [
+        },
         {
           "id": "58557a30-7a00-4959-ad25-acb02ec84499",
           "text": "अन्नाद् वै प्रजाः प्रजायन्ते।"
@@ -2433,16 +2358,16 @@
         {
           "id": "c448814c-46e2-4433-971e-0c5448044e36",
           "text": "पृथिवी पुच्छं प्रतिष्ठा।"
+        },
+        {
+          "id": "ef5d19f2-08b0-4ae4-bab7-f0c14910d9d2",
+          "text": "तदप्येष श्लोको भवति॥ २/२॥"
         }
       ]
     },
     {
       "content_type": "Mula",
       "children": [
-        {
-          "id": "ef5d19f2-08b0-4ae4-bab7-f0c14910d9d2",
-          "text": "तदप्येष श्लोको भवति॥ २/२॥"
-        },
         {
           "id": "be2a21c6-8b66-4a2f-acdd-5f309ee7e83c",
           "text": "प्राणं देवा अनु प्राणन्ति।"
@@ -4010,12 +3935,7 @@
         {
           "id": "b4a8114e-71b1-45ef-8fa2-bb91bcb5823a",
           "text": "इत्यादिवद् विशेषितत्वादुपपत्तेः।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "310f32e5-7223-4015-88b2-2f0875e24c9d",
           "text": "नचान्नमयदीनामब्रह्मत्वे किञ्चिन्मानम्।"
@@ -4077,12 +3997,7 @@
         {
           "id": "5e387e0d-1272-4b98-83a3-1404a3118ca3",
           "text": "नच लौकिकान्नस्यात्तृत्वमस्ति।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -4099,22 +4014,19 @@
         {
           "id": "574fcf1a-7019-4dde-89ae-36dcebdc9476",
           "text": "इति श्रुतेरविद्यमानोपासनाद् दोषावगतेश्च।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
             {
               "id": "48bbfc9c-94fc-4e02-8dbe-d10f0604e837",
               "text": "“नच रमन्त्यहो असदुपासनयाऽऽत्महनः”",
-              "kutra": "भागवतम् १०/९४/२४"
+              "kutra": "भागवतम् १०/९४/२४",
+              "reference": "270d5f92-9612-40b6-a0d3-664ddc61f230"
             }
           ],
-          "kutra": "भागवतम् १०/९४/२४"
+          "kutra": "भागवतम् १०/९४/२४",
+          "link": "270d5f92-9612-40b6-a0d3-664ddc61f230"
         },
         {
           "id": "057cc290-5b8c-4532-b8c9-45c8bd74a65b",
@@ -4214,12 +4126,7 @@
         {
           "id": "2c0fa22a-269a-4a13-a36f-0c554bf89ecf",
           "text": "इति मुक्तिप्रस्तावात्।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "id": "518f9bdf-b666-445f-b9c2-384aa8817637",
           "text": "“सैषाऽऽनन्दस्य मीमांसा”",
@@ -4254,12 +4161,7 @@
         {
           "id": "a72c8824-507d-4dd6-a95f-bbb0ca9565ad",
           "text": "नच मुख्या श्रोत्रियता।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -4379,12 +4281,7 @@
         {
           "id": "f6373dc3-7c4a-47e4-9018-068384982547",
           "text": "इति पाद्मे।"
-        }
-      ]
-    },
-    {
-      "content_type": "Sarvamula",
-      "children": [
+        },
         {
           "pramana": true,
           "children": [
@@ -4653,7 +4550,7 @@
       "children": [
         {
           "id": "73126dd2-047b-4325-8f6e-88a20e2d4ae8",
-          "text": "॥ इति ब्रह्मवल्ली॥"
+          "text": "॥ इति तैत्तिरीयोपनिषदि ब्रह्मवल्ली॥"
         }
       ]
     },
@@ -6064,7 +5961,7 @@
       ]
     },
     {
-      "content_type": "Colophon_Mula",
+      "content_type": "Colophon_Sarvamula",
       "children": [
         {
           "id": "0293b665-eabc-4cd7-a325-58a0ce2258d2",
@@ -9882,7 +9779,7 @@
       }
     },
     "2026b4ef-1240-4947-9230-394560a2df37": {
-      "text": "॥ इति शिक्षावल्ली॥",
+      "text": "॥ इति तैत्तिरीयोपनिषदि शिक्षावल्ली॥",
       "kutra": "",
       "pratika_type": "",
       "pathanatara": {
@@ -13686,7 +13583,8 @@
       "pathanatara": {
         "bg_patha": "",
         "trk_patha": ""
-      }
+      },
+      "reference": "270d5f92-9612-40b6-a0d3-664ddc61f230"
     },
     "057cc290-5b8c-4532-b8c9-45c8bd74a65b": {
       "text": "इति च भागवते।",
@@ -14520,7 +14418,7 @@
       }
     },
     "73126dd2-047b-4325-8f6e-88a20e2d4ae8": {
-      "text": "॥ इति ब्रह्मवल्ली॥",
+      "text": "॥ इति तैत्तिरीयोपनिषदि ब्रह्मवल्ली॥",
       "kutra": "",
       "pratika_type": "",
       "pathanatara": {
